@@ -44,10 +44,11 @@
 ## 目录
 
 - [ROADMAP.md](ROADMAP.md) — 24 周学习路线
-- [week01/](week01/) — Week 1：环境、张量、自动求导（进行中）
+- [week01/](week01/) — Week 1：环境、张量、自动求导、最小训练循环（进行中）
 - [progress.md](progress.md) — 示例学习进度
 - [scripts/check_env.py](scripts/check_env.py) — 环境检查
 - [week01/step02_autograd.py](week01/step02_autograd.py) — 张量与自动求导练习
+- [week01/step03_linear_regression.py](week01/step03_linear_regression.py) — 第一个最小训练循环
 
 ## 环境与平台
 

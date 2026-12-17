@@ -38,4 +38,4 @@ MPS available: True
 - 如果提示找不到 `uv`：确认 `uv --version` 能运行，或重新安装 uv。
 - 如果报错：记录系统、Python 版本、完整报错，再排查。
 
-下一步：[Week 1 · Step 2：张量与自动求导](step02.md)
+下一步：[Week 1 · Step 2：张量与自动求导](step02.md) → [Week 1 · Step 3：最小训练循环](step03.md)
